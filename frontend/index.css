@@ -15,5 +15,17 @@
     margin-bottom: 4px;
     border-radius: 30px;
     padding:4px 
-
+}
+#navbar{
+    text-align: center;
+    border-width: 2px;
+    padding: 10px;
+    background-color: burlywood;
+    margin-bottom:5px;
+}
+#navbar a{
+    padding: 2px;
+    text-decoration: none;
+    color: black;
+    margin:2px
 }
