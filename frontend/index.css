@@ -18,7 +18,7 @@
 }
 #navbar{
     text-align: center;
-    border-width: 2px;
+    border-style: solid;
     padding: 10px;
     background-color: burlywood;
     margin-bottom:5px;
